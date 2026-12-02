@@ -1,17 +1,16 @@
 # Hi, I'm Paulo
 
-I'm a developer interested in backend engineering, systems programming, infrastructure, and the intersection between software and hardware.
+**Software Developer | Backend Engineering | Systems Programming**
 
-I enjoy understanding how things work beneath the abstraction layer — from application architecture and network protocols to operating systems and microcontrollers.
+I'm a software developer focused on building reliable, maintainable and efficient software. My interests span backend development, systems programming and infrastructure, with an emphasis on performance, software architecture and understanding how systems work beyond the application layer.
 
-## Technical interests
+## Technical skills
 
-- **Backend engineering:** REST APIs, service architecture, databases, testing and performance.
-- **Systems programming:** Rust, Go, concurrency and low-level software.
-- **Infrastructure:** Linux, containers, cloud computing, networking and CI/CD.
-- **Automation:** Python, scripting and automated workflows.
-- **Embedded systems:** ESP32, Arduino, sensors and automotive electronics.
-- **Security:** network security and experimentation in controlled lab environments.
+- **Backend development:** REST APIs, service architecture, relational databases and database migrations.
+- **Systems programming:** Rust, Go, concurrency and performance benchmarking.
+- **Infrastructure & DevOps:** Linux, Docker, cloud computing, networking and CI/CD.
+- **Software quality:** Automated testing, modular architecture, structured logging and error handling.
+- **Automation & integration:** Python, shell scripting and API integrations.
 
 ## Languages & tools
 
@@ -29,21 +28,11 @@ I enjoy understanding how things work beneath the abstraction layer — from app
 ![Neovim](https://img.shields.io/badge/Neovim-57A143?style=flat-square&logo=neovim&logoColor=white)
 ![PlatformIO](https://img.shields.io/badge/PlatformIO-F5822A?style=flat-square&logo=platformio&logoColor=white)
 
-## Projects & experiments
+## Engineering interests
 
-| Project | Focus |
-| --- | --- |
-| Devices API | Go, REST APIs, PostgreSQL, migrations and containerized services |
-| Automated video pipeline | Python, AI-assisted content generation and media processing |
-| Digital dashboard for a 1988 Volkswagen Kombi | Microcontrollers, displays and automotive instrumentation |
-| Networking experiments | DNS, network services, virtualization and self-hosted infrastructure |
+- Scalable and reliable backend systems.
+- Software performance and resource efficiency.
+- Network protocols and self-hosted infrastructure.
+- Embedded systems and hardware–software integration.
 
-## Currently exploring
-
-- Performance benchmarking and reliable backend architecture.
-- Embedded development and communication between hardware components.
-- Self-hosted services and network infrastructure.
-
----
-
-*Build things. Understand how they work. Make them better.*
+I value clean code, thoughtful technical decisions and continuous learning.
